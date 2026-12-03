@@ -379,6 +379,85 @@ body{
 }
 
 
+.semanaTopo{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    margin:10px 0 20px 0;
+}
+
+.semanaInfo{
+    text-align:center;
+    flex:1;
+}
+
+.semanaInfo h2{
+    margin:0;
+    font-size:22px;
+    font-weight:600;
+}
+
+#periodoSemana{
+    margin-top:5px;
+    font-size:14px;
+    color:#777;
+}
+
+.navSemana{
+    width:42px;
+    height:42px;
+    border:none;
+    border-radius:50%;
+    background:#eeeae6;
+    color:#222;
+    font-size:28px;
+    line-height:1;
+    cursor:pointer;
+}
+
+.navSemana:hover{
+    background:#dedad6;
+}
+
+.semanaHoje{
+    text-align:center;
+    margin-bottom:24px;
+}
+
+.semanaHoje button{
+    border:none;
+    background:transparent;
+    color:#555;
+    font-size:13px;
+    cursor:pointer;
+    padding:5px 12px;
+    border-radius:15px;
+}
+
+.semanaHoje button:hover{
+    background:#eeeae6;
+}
+
+.botaoSair{
+    position:absolute;
+    top:30px;
+    right:30px;
+
+    border:none;
+    background:#eeeae6;
+    color:#555;
+
+    padding:8px 16px;
+    border-radius:20px;
+
+    font-size:13px;
+    cursor:pointer;
+}
+
+.botaoSair:hover{
+    background:#dedad6;
+}
+
 
 /* ==============================
    AURORA — VISÃO MENSAL
@@ -420,33 +499,367 @@ body{
 .blocoPlanejamento{background:#efede9;border-radius:18px;padding:18px;margin-bottom:18px}.subtitulo{color:#777;font-size:13px;margin:6px 0 14px}.configGrid{display:grid;grid-template-columns:1fr 1fr;gap:10px}.rotulo{display:block;font-size:12px;color:#777;margin:4px 0}.diasFixos{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}.diasFixos label,.checkFixo{background:#fff;padding:9px 11px;border-radius:10px;font-size:13px;color:#555;cursor:pointer}.diasFixos input,.checkFixo input{margin-right:5px}.avisoFixo{font-size:12px;color:#777;margin-top:10px;line-height:1.5}.checkFixo{display:block;margin-top:10px}@media(max-width:480px){.configGrid{grid-template-columns:1fr}}
 
 /* ==============================
-   AURORA — OBJETIVOS INTELIGENTES
+   AURORA — OBJETIVOS
    ============================== */
-.blocoObjetivos{background:#efede9;border-radius:18px;padding:18px;margin-bottom:18px}
-.blocoObjetivos h3{font-size:18px;font-weight:500}
-.blocoObjetivos .subtitulo{margin-bottom:14px}
-.objetivoForm{display:grid;grid-template-columns:1fr 1fr;gap:10px}
-.objetivoForm .campo.full{grid-column:1/-1}
-.objetivoForm textarea{resize:vertical;min-height:70px}
-.objetivoCards{display:flex;flex-direction:column;gap:12px}
-.objetivoCard{background:#fff;border-radius:16px;padding:15px;border:1px solid #ece9e5}
-.objetivoTopo{display:flex;justify-content:space-between;gap:10px;align-items:flex-start}
-.objetivoNome{font-weight:600;font-size:15px}
-.objetivoMeta{font-size:12px;color:#777;margin-top:6px;line-height:1.5}
-.objetivoPrazo{font-size:11px;padding:6px 8px;border-radius:9px;background:#f1efeb;white-space:nowrap}
-.objetivoPrazo.urgente{background:#f7e6e6;color:#8b2020}
-.objetivoPrazo.atencao{background:#faf6ec;color:#8a6815}
-.objetivoPrazo.ok{background:#f3f7f2;color:#476341}
-.objetivoAnalise{margin-top:12px;padding:11px;border-radius:12px;background:#f8f7f5;font-size:12px;line-height:1.55;color:#555}
-.objetivoAnalise strong{color:#222}
-.objetivoAcoes{display:flex;gap:8px;margin-top:11px}
-.objetivoAcoes button{flex:1;border:0;border-radius:10px;padding:9px;cursor:pointer;font-size:12px}
-.btnPlanejarObjetivo{background:#17171c;color:#fff}
-.btnExcluirObjetivo{background:#efede9;color:#b21f2d}
-.sugestaoAurora{margin-top:10px;padding:12px;border-radius:12px;background:#17171c;color:#fff;font-size:12px;line-height:1.55}
-.objetivoVazio{padding:18px;text-align:center;color:#777;font-size:13px;background:#efede9;border-radius:16px}
-.badgePrioridade{font-size:10px;letter-spacing:.6px;text-transform:uppercase;color:#777}
-@media(max-width:480px){.objetivoForm{grid-template-columns:1fr}.objetivoForm .campo.full{grid-column:auto}}
+
+.objetivosHero{
+    background:#17171c;
+    color:#fff;
+    border-radius:24px;
+    padding:28px 30px;
+    margin-bottom:18px;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:25px;
+}
+
+.objetivosHeroTexto{
+    max-width:680px;
+}
+
+.objetivosEyebrow{
+    font-size:10px;
+    letter-spacing:2px;
+    color:#aaa;
+}
+
+.objetivosHero h2{
+    margin:9px 0 8px;
+    font-size:27px;
+    font-weight:500;
+    line-height:1.15;
+}
+
+.objetivosHero p{
+    margin:0;
+    color:#b9b9bd;
+    font-size:13px;
+    line-height:1.6;
+}
+
+.objetivosHeroIcon{
+    width:58px;
+    height:58px;
+    min-width:58px;
+    border-radius:50%;
+    background:#efede9;
+    color:#17171c;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-size:25px;
+}
+
+.blocoObjetivos{
+    background:#efede9;
+    border-radius:22px;
+    padding:25px;
+    margin-bottom:18px;
+}
+
+.secaoTitulo{
+    margin-bottom:22px;
+}
+
+.secaoTitulo > div{
+    display:flex;
+    align-items:center;
+    gap:10px;
+}
+
+.secaoTitulo h3{
+    margin:0;
+    font-size:19px;
+    font-weight:500;
+}
+
+.secaoTitulo p{
+    margin:7px 0 0 35px;
+    color:#777;
+    font-size:12px;
+}
+
+.numeroSecao{
+    width:25px;
+    height:25px;
+    border-radius:50%;
+    background:#17171c;
+    color:#fff;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-size:10px;
+    flex-shrink:0;
+}
+
+.objetivoForm{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:17px;
+}
+
+.campoGrupo{
+    display:flex;
+    flex-direction:column;
+}
+
+.campoNome{
+    grid-column:1 / -1;
+}
+
+.campoObservacao{
+    grid-column:1 / -1;
+}
+
+.rotuloObjetivo{
+    font-size:11px;
+    color:#666;
+    margin-bottom:7px;
+    font-weight:500;
+}
+
+.objetivoForm .campo{
+    width:100%;
+    box-sizing:border-box;
+    border:none;
+    outline:none;
+    border-radius:13px;
+    background:#fff;
+    padding:13px 14px;
+    color:#222;
+    font-size:13px;
+}
+
+.objetivoForm .campo:focus{
+    box-shadow:0 0 0 2px rgba(23,23,28,.08);
+}
+
+.objetivoForm .campo::placeholder{
+    color:#aaa;
+}
+
+.objetivoForm textarea{
+    resize:vertical;
+    min-height:85px;
+    font-family:inherit;
+}
+
+.tempoObjetivo{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:8px;
+}
+
+.tempoObjetivo > div{
+    display:flex;
+    align-items:center;
+    gap:6px;
+}
+
+.tempoObjetivo .campo{
+    min-width:0;
+}
+
+.tempoObjetivo span{
+    color:#888;
+    font-size:11px;
+}
+
+.ajudaCampo{
+    margin-top:6px;
+    color:#999;
+    font-size:10px;
+}
+
+.dicaObjetivo{
+    margin-top:20px;
+    padding:13px 15px;
+    border-radius:14px;
+    background:#f7f5f2;
+    display:flex;
+    gap:11px;
+    align-items:flex-start;
+}
+
+.dicaObjetivo > span{
+    color:#17171c;
+    font-size:16px;
+}
+
+.dicaObjetivo strong{
+    font-size:11px;
+    font-weight:600;
+}
+
+.dicaObjetivo p{
+    margin:4px 0 0;
+    color:#777;
+    font-size:11px;
+    line-height:1.5;
+}
+
+.btnCriarObjetivo{
+    width:100%;
+    margin-top:18px;
+    border:none;
+    border-radius:14px;
+    padding:14px;
+    background:#17171c;
+    color:#fff;
+    font-size:13px;
+    font-weight:500;
+    cursor:pointer;
+    transition:.15s;
+}
+
+.btnCriarObjetivo:hover{
+    transform:translateY(-1px);
+    opacity:.93;
+}
+
+.btnCriarObjetivo span{
+    font-size:18px;
+    vertical-align:-1px;
+    margin-right:5px;
+}
+
+.objetivosListaTitulo{
+    margin-bottom:18px;
+}
+
+.objetivoCards{
+    display:flex;
+    flex-direction:column;
+    gap:12px;
+}
+
+.objetivoCard{
+    background:#fff;
+    border:none;
+    border-radius:17px;
+    padding:18px;
+    box-shadow:0 4px 14px rgba(0,0,0,.03);
+}
+
+.objetivoNome{
+    font-size:16px;
+    font-weight:600;
+    color:#17171c;
+}
+
+.badgePrioridade{
+    margin-top:5px;
+    font-size:10px;
+    letter-spacing:.5px;
+    text-transform:uppercase;
+    color:#888;
+}
+
+.objetivoMeta{
+    font-size:11px;
+    color:#777;
+    margin-top:10px;
+    line-height:1.6;
+}
+
+.objetivoPrazo{
+    font-size:10px;
+    padding:7px 10px;
+    border-radius:20px;
+    background:#f1efeb;
+    white-space:nowrap;
+}
+
+.objetivoAnalise{
+    margin-top:14px;
+    padding:13px;
+    border-radius:13px;
+    background:#f7f5f2;
+    font-size:11px;
+    line-height:1.6;
+    color:#666;
+}
+
+.objetivoAnalise strong{
+    color:#222;
+}
+
+.sugestaoAurora{
+    margin-top:10px;
+    padding:13px;
+    border-radius:13px;
+    background:#17171c;
+    color:#fff;
+    font-size:11px;
+    line-height:1.6;
+}
+
+.objetivoAcoes{
+    display:flex;
+    gap:8px;
+    margin-top:12px;
+}
+
+.objetivoAcoes button{
+    border:0;
+    border-radius:11px;
+    padding:10px;
+    cursor:pointer;
+    font-size:11px;
+}
+
+.btnPlanejarObjetivo{
+    flex:1;
+    background:#17171c;
+    color:#fff;
+}
+
+.btnExcluirObjetivo{
+    background:#efede9;
+    color:#999;
+    padding-left:16px !important;
+    padding-right:16px !important;
+}
+
+.objetivoVazio{
+    padding:35px 20px;
+    text-align:center;
+    color:#888;
+    font-size:12px;
+    line-height:1.7;
+    background:#fff;
+    border-radius:17px;
+}
+
+@media(max-width:600px){
+
+    .objetivosHero{
+        padding:23px;
+    }
+
+    .objetivosHero h2{
+        font-size:22px;
+    }
+
+    .objetivosHeroIcon{
+        display:none;
+    }
+
+    .objetivoForm{
+        grid-template-columns:1fr;
+    }
+
+    .campoNome,
+    .campoObservacao{
+        grid-column:auto;
+    }
+
+    .blocoObjetivos{
+        padding:19px;
+    }
+
+}
 
 /* ==============================
    AURORA — TELA DE LOGIN
@@ -625,6 +1038,8 @@ body{
                 <div id="dataHoje"></div>
             </div>
 
+            <button class="botaoSair" onclick="sairAurora()">Sair</button>
+
             <!-- ABAS -->
 <div class="tabs">
     <button class="tab active" id="btnHoje" onclick="mostrarHoje()">Hoje</button>
@@ -717,7 +1132,22 @@ body{
 
         <div id="telaSemana"style="display:none;">
 
-          <div class="layoutSemana"></div>
+        <div class="semanaTopo">
+            <button class="navSemana" onclick="mudarSemana(-1)">‹</button>
+
+            <div class="semanaInfo">
+                <h2 id="tituloSemana">Semana atual</h2>
+                <div id="periodoSemana"></div>
+            </div>
+
+            <button class="navSemana" onclick="mudarSemana(1)">›</button>
+        </div>
+
+        <div class="semanaHoje">
+            <button onclick="irParaSemanaAtual()">Hoje</button>
+        </div>
+
+        <div class="layoutSemana"></div>
 
                 <div class="capacidadeCard">
 
@@ -813,41 +1243,219 @@ body{
 <!-- ===================== -->
 <!-- TELA OBJETIVOS -->
 <!-- ===================== -->
-<div id="telaObjetivos" style="display:none;">
-    <div class="blocoObjetivos">
-        <h3>O que você precisa fazer?</h3>
-        <p class="subtitulo">Objetivos não precisam de hora marcada. A Aurora transforma sua intenção em tempo planejável.</p>
 
-        <div class="objetivoForm">
-            <input id="objetivoNome" class="campo full" placeholder="Ex.: Estudar para a FUVEST">
-            <input id="objetivoCategoria" class="campo" placeholder="Categoria (ex.: Estudos, Trabalho)">
-            <select id="objetivoPrioridade" class="campo">
-                <option value="3">Prioridade alta</option>
-                <option value="2" selected>Prioridade média</option>
-                <option value="1">Prioridade baixa</option>
-            </select>
-            <div>
-                <label class="rotulo">Tempo estimado total</label>
-                <div class="configGrid">
-                    <input id="objetivoHoras" class="campo" type="number" min="0" value="1" placeholder="Horas">
-                    <input id="objetivoMinutos" class="campo" type="number" min="0" max="59" step="5" value="0" placeholder="Minutos">
-                </div>
-            </div>
-            <div>
-                <label class="rotulo">Prazo (opcional)</label>
-                <input id="objetivoPrazo" class="campo" type="date">
-            </div>
-            <textarea id="objetivoObservacao" class="campo full" placeholder="Observação: o que precisa ser feito, matéria, conteúdo, etc."></textarea>
+<div id="telaObjetivos" style="display:none;">
+
+    <div class="objetivosHero">
+        <div class="objetivosHeroTexto">
+            <span class="objetivosEyebrow">OBJETIVOS</span>
+
+            <h2>Transforme uma intenção em um plano.</h2>
+
+            <p>
+                Conte à Aurora o que você quer realizar.
+                Ela considera tempo, prioridade, prazo e sua capacidade
+                para encontrar espaço na sua rotina.
+            </p>
         </div>
 
-        <button class="btnAdicionar" onclick="adicionarObjetivo()">Salvar objetivo</button>
+        <div class="objetivosHeroIcon">
+            ✦
+        </div>
     </div>
 
-    <div class="blocoObjetivos">
-        <h3>Meus objetivos</h3>
-        <p class="subtitulo">A Aurora analisa prazo, prioridade, duração e capacidade antes de sugerir onde colocar cada objetivo.</p>
-        <div id="listaObjetivos" class="objetivoCards"></div>
+
+    <div class="blocoObjetivos objetivoCriar">
+
+        <div class="secaoTitulo">
+            <div>
+                <span class="numeroSecao">01</span>
+                <h3>O que você quer realizar?</h3>
+            </div>
+
+            <p>
+                Comece pelo resultado que você quer alcançar.
+            </p>
+        </div>
+
+
+        <div class="objetivoForm">
+
+            <div class="campoGrupo campoNome">
+                <label class="rotuloObjetivo">
+                    Seu objetivo
+                </label>
+
+                <input
+                    id="objetivoNome"
+                    class="campo"
+                    placeholder="Ex.: Concluir meu TCC"
+                >
+            </div>
+
+
+            <div class="campoGrupo">
+
+                <label class="rotuloObjetivo">
+                    Categoria
+                </label>
+
+                <input
+                    id="objetivoCategoria"
+                    class="campo"
+                    placeholder="Ex.: Estudos, Trabalho, Pessoal"
+                >
+
+            </div>
+
+
+            <div class="campoGrupo">
+
+                <label class="rotuloObjetivo">
+                    Prioridade
+                </label>
+
+                <select id="objetivoPrioridade" class="campo">
+
+                    <option value="3">
+                        🔴 Alta
+                    </option>
+
+                    <option value="2" selected>
+                        🟡 Média
+                    </option>
+
+                    <option value="1">
+                        🟢 Baixa
+                    </option>
+
+                </select>
+
+            </div>
+
+
+            <div class="campoGrupo">
+
+                <label class="rotuloObjetivo">
+                    Quanto tempo você estima?
+                </label>
+
+                <div class="tempoObjetivo">
+
+                    <div>
+                        <input
+                            id="objetivoHoras"
+                            class="campo"
+                            type="number"
+                            min="0"
+                            value="1"
+                            placeholder="Horas"
+                        >
+
+                        <span>horas</span>
+                    </div>
+
+
+                    <div>
+                        <input
+                            id="objetivoMinutos"
+                            class="campo"
+                            type="number"
+                            min="0"
+                            max="59"
+                            step="5"
+                            value="0"
+                            placeholder="Minutos"
+                        >
+
+                        <span>min</span>
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <div class="campoGrupo">
+
+                <label class="rotuloObjetivo">
+                    Quando você gostaria de concluir?
+                </label>
+
+                <input
+                    id="objetivoPrazo"
+                    class="campo"
+                    type="date"
+                >
+
+                <small class="ajudaCampo">
+                    Opcional — deixe em branco se não houver prazo.
+                </small>
+
+            </div>
+
+
+            <div class="campoGrupo campoObservacao">
+
+                <label class="rotuloObjetivo">
+                    Algum detalhe importante?
+                </label>
+
+                <textarea
+                    id="objetivoObservacao"
+                    class="campo"
+                    placeholder="Ex.: capítulos 1 a 5, exercícios de econometria, referências do TCC..."
+                ></textarea>
+
+            </div>
+
+        </div>
+
+
+        <div class="dicaObjetivo">
+            <span>✦</span>
+
+            <div>
+                <strong>Você não precisa decidir quando estudar.</strong>
+
+                <p>
+                    A Aurora usa essas informações para procurar
+                    um espaço adequado na sua rotina.
+                </p>
+            </div>
+        </div>
+
+
+        <button
+            class="btnCriarObjetivo"
+            onclick="adicionarObjetivo()"
+        >
+            <span>+</span>
+            Criar objetivo
+        </button>
+
     </div>
+
+
+    <div class="blocoObjetivos objetivosExistentes">
+
+        <div class="secaoTitulo objetivosListaTitulo">
+
+            <div>
+                <span class="numeroSecao">02</span>
+                <h3>Seus objetivos</h3>
+            </div>
+
+            <p>
+                A Aurora encontra o melhor momento para colocá-los na sua rotina.
+            </p>
+
+        </div>
+
+        <div id="listaObjetivos" class="objetivoCards"></div>
+
+    </div>
+
 </div>
 
 <div id="telaPlanejamento" style="display:none;">
@@ -934,6 +1542,10 @@ async function criarContaAurora() {
     mensagem.textContent = "Conta criada! Verifique seu e-mail.";
 }
 
+// ==========================================
+// Entrar
+// ==========================================
+
 async function entrarAurora() {
     const email = document.getElementById("emailLogin").value;
     const senha = document.getElementById("senhaLogin").value;
@@ -964,6 +1576,52 @@ async function entrarAurora() {
     mensagem.textContent = "";
 
     console.log("Usuário conectado:", data.user.email);
+}
+
+// ==========================================
+// Pular login se já existir
+// ==========================================
+
+async function verificarSessaoAurora(){
+
+    const { data, error } = await supabaseClient.auth.getSession();
+
+    if(error){
+        console.error("Erro ao verificar sessão:", error);
+        return;
+    }
+
+    if(data.session){
+
+        document.getElementById("telaLogin").style.display = "none";
+        document.getElementById("appAurora").style.display = "block";
+
+        await carregarAtividadesSupabase();
+
+        console.log(
+            "Sessão recuperada:",
+            data.session.user.email
+        );
+    }
+}
+
+// ==========================================
+// Sair 
+// ==========================================
+
+async function sairAurora() {
+
+    const { error } = await supabaseClient.auth.signOut();
+
+    if (error) {
+        console.error("Erro ao sair:", error);
+        return;
+    }
+
+    document.getElementById("appAurora").style.display = "none";
+    document.getElementById("telaLogin").style.display = "flex";
+
+    console.log("Usuário saiu da Aurora.");
 }
 
 // ==========================================
@@ -1053,6 +1711,7 @@ let intervalo = null;
 let timerRodando = false;
 let atividadeAtual = null;
 let dataMesAtual = new Date(new Date().getFullYear(), new Date().getMonth(), 1);
+let semanaOffset = 0;
 
 const diasSemana = ["domingo","segunda","terca","quarta","quinta","sexta","sabado"];
 const nomesDias = ["Dom","Seg","Ter","Qua","Qui","Sex","Sáb"];
@@ -1482,6 +2141,26 @@ async function adicionarProjeto(){
 }
 
 function renderizarSemana(){
+
+    const hoje = new Date();
+    hoje.setHours(0, 0, 0, 0);
+
+    const diaHoje = hoje.getDay();
+    const diferencaParaSegunda = diaHoje === 0 ? -6 : 1 - diaHoje;
+
+    const inicioSemana = new Date(hoje);
+    inicioSemana.setDate(
+        hoje.getDate() + diferencaParaSegunda + (semanaOffset * 7)
+    );
+    inicioSemana.setHours(0, 0, 0, 0);
+
+    const fimSemana = new Date(inicioSemana);
+    fimSemana.setDate(inicioSemana.getDate() + 6);
+    fimSemana.setHours(23, 59, 59, 999);
+
+    const inicioISO = formatarDataISO(inicioSemana);
+    const fimISO = formatarDataISO(fimSemana);
+
     const dias = diasSemana.slice(1);
 
     dias.forEach(dia => {
@@ -1492,28 +2171,78 @@ function renderizarSemana(){
         }
     });
 
+    const tituloSemana = document.getElementById("tituloSemana");
+    const periodoSemana = document.getElementById("periodoSemana");
+
+    if(tituloSemana && periodoSemana){
+
+        if(semanaOffset === 0){
+            tituloSemana.innerText = "Semana atual";
+        } else if(semanaOffset < 0){
+            tituloSemana.innerText = "Semana anterior";
+        } else {
+            tituloSemana.innerText = "Próxima semana";
+        }
+
+        periodoSemana.innerText =
+            formatarDataBonita(inicioISO) +
+            " — " +
+            formatarDataBonita(fimISO);
+    }
+
     atividades.forEach((item, index) => {
-        const lista = document.getElementById((item.dia || '') + 'Lista');
+
+        const lista = document.getElementById(
+            (item.dia || '') + 'Lista'
+        );
 
         if(!lista){
             return;
         }
 
-        const data = item.data
-            ? ` · ${formatarDataBonita(item.data)}`
-            : '';
+        if(item.fixa){
+
+            lista.innerHTML += `
+                <div class="atividadeExtra">
+                    🔁
+                    ${item.nome}
+                    (${formatarHoras(item.minutos)})
+                    · fixa semanal
+                    <button onclick="removerProjeto(${index})">✖</button>
+                </div>
+            `;
+
+            return;
+        }
+
+        if(!item.data){
+            return;
+        }
+
+        if(item.data < inicioISO || item.data > fimISO){
+            return;
+        }
 
         lista.innerHTML += `
             <div class="atividadeExtra">
-                ${item.fixa ? '🔁' : '✅'}
+                ✅
                 ${item.nome}
                 (${formatarHoras(item.minutos)})
-                ${item.fixa ? ' · fixa semanal' : ''}
-                ${data}
+                · ${formatarDataBonita(item.data)}
                 <button onclick="removerProjeto(${index})">✖</button>
             </div>
         `;
     });
+}
+
+function mudarSemana(delta){
+    semanaOffset += delta;
+    renderizarSemana();
+}
+
+function irParaSemanaAtual(){
+    semanaOffset = 0;
+    renderizarSemana();
 }
 
 function calcularCapacidadeDia(){return calcularCapacidadeData(formatarDataISO(new Date())).rotina;}
@@ -1643,7 +2372,7 @@ document.getElementById("dataHoje").innerText=obterDataAtual();
 carregarTrabalho();
 document.getElementById("trabalhoModelo").addEventListener("change", atualizarCamposTrabalho);
 atualizarCamposTrabalho();
-renderizarSemana();renderizarCapacidade();atualizarTelaHoje();renderizarMes();renderizarObjetivos();
+renderizarSemana();renderizarCapacidade();atualizarTelaHoje();renderizarMes();renderizarObjetivos();verificarSessaoAurora();
 </script>
 
 </body>
