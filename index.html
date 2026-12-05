@@ -975,6 +975,23 @@ body{
 
 <body>
 
+<script>
+  // Registra o Service Worker da Aurora
+  if ("serviceWorker" in navigator) {
+    window.addEventListener("load", async () => {
+      try {
+        const registro = await navigator.serviceWorker.register("./sw.js");
+
+        console.log("Aurora: Service Worker registrado!", registro);
+      } catch (erro) {
+        console.error("Aurora: erro ao registrar Service Worker:", erro);
+      }
+    });
+  } else {
+    console.log("Este navegador não oferece suporte a Service Workers.");
+  }
+</script>
+    
 <!-- =============================== -->
 <!-- TELA DE LOGIN -->
 <!-- =============================== -->
